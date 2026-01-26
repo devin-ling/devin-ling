@@ -1,6 +1,6 @@
 ## my readme
 
-I've tried to document my efforts, habits, and loves via journaling, self-recorded accounts, and Strava blogging. I have failed to stick to those, as they feel like a chore much of the time. So going to try this. 
+I've tried to document my efforts, habits, and loves via journaling and self-recorded accounts. I have failed to stick to those, as they feel like a chore much of the time. So going to try this. 
 
 Most of this will be learnings as I navigate through this ever-evolving engineering landscape 🫠
 
